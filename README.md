@@ -2,6 +2,25 @@
 
 A full-stack application workflow tracker built with Django Ninja (backend) and React (frontend) as part of a take-home assignment for a Junior–Mid Django/React Full-Stack Developer role.
 
+**Author:** Peter Sikuku  
+**Email:** mutungapeterdev@gmail.com
+**Github Email:** petersiku99@gmail.com
+---
+
+## Screenshots
+
+### Applications List
+![Applications List](screenshot-applications-list.png)
+
+### New Application Form
+![New Application Form](screenshot-new-application.png)
+
+### Application Detail View
+![Application Detail](screenshot-application-detail.png)
+
+### Record Decision Modal
+![Record Decision](screenshot-record-decision.png)
+
 ---
 
 ## Project Structure
@@ -55,12 +74,16 @@ To generate a secure `SECRET_KEY` run:
 python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"
 ```
 
+### Run Migrations
+
 ```bash
-# Run migrations
 python manage.py makemigrations
 python manage.py migrate
+```
 
-# Start the development server
+### Start the Backend Server
+
+```bash
 python manage.py runserver
 ```
 
@@ -88,8 +111,9 @@ Open `frontend/.env` and confirm the value:
 VITE_BASE_URL=http://127.0.0.1:8000/api
 ```
 
+### Start the Frontend Dev Server
+
 ```bash
-# Start the development server
 npm run dev
 ```
 
